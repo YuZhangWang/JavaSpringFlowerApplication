@@ -30,7 +30,7 @@
 | 原始目录 | `Java/23SpringFlowerApplication` |
 | 早期聚合仓库 | [`Java-Demo`](https://github.com/YuZhangWang/Java-Demo) |
 | 独立仓库 | [`JavaSpringFlowerApplication`](https://github.com/YuZhangWang/JavaSpringFlowerApplication) |
-| 配套博客 | [Spring Flower Application](https://yuzhang.wang/project-java-spring-flower-application/) |
+| 配套博客 | [Spring Flower Application](https://yuzhang.wang/281-java-spring-flower-application/) |
 
 ## 目录结构
 
@@ -124,7 +124,7 @@ mvn clean package
 
 ## 相关文章
 
-- 博客文章：[Spring Flower Application](https://yuzhang.wang/project-java-spring-flower-application/)
+- 博客文章：[Spring Flower Application](https://yuzhang.wang/281-java-spring-flower-application/)
 - GitHub 仓库：[JavaSpringFlowerApplication](https://github.com/YuZhangWang/JavaSpringFlowerApplication)
 - 项目总览：[YuZhangWang 的项目档案](https://yuzhang.wang/project/)
 
